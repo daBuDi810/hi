@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e2f0f8">
+  <title>Our Little Universe ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div id="particles" aria-hidden="true"></div>
+
+  <!-- OPENING SCREEN -->
+  <section id="opening">
+    <div class="opening-content">
+      <p class="eyebrow">A little place made with love</p>
+      <h1>Our Little Universe ♡</h1>
+      <p class="opening-subtitle">
+        A world filled with our memories, made just for you.
+      </p>
+
+      <div class="intro-tree" aria-hidden="true">
+        <div class="intro-crown crown-a"></div>
+        <div class="intro-crown crown-b"></div>
+        <div class="intro-crown crown-c"></div>
+        <div class="intro-trunk"></div>
+      </div>
+
+      <div class="pin-lock">
+        <h2>Our Secret Garden ♡</h2>
+        <p>Enter our special four-digit code.</p>
+
+        <div class="pin-inputs">
+          <input class="pin-digit" type="password" maxlength="1"
+                 inputmode="numeric" aria-label="PIN digit 1">
+          <input class="pin-digit" type="password" maxlength="1"
+                 inputmode="numeric" aria-label="PIN digit 2">
+          <input class="pin-digit" type="password" maxlength="1"
+                 inputmode="numeric" aria-label="PIN digit 3">
+          <input class="pin-digit" type="password" maxlength="1"
+                 inputmode="numeric" aria-label="PIN digit 4">
+        </div>
+
+        <button id="unlockButton" type="button">
+          Unlock Our World ♡
+        </button>
+
+        <p id="pinMessage" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- MAIN DASHBOARD -->
+  <main id="dashboard" hidden>
+
+    <header class="dashboard-header">
+      <p class="eyebrow">A universe made of us</p>
+      <h1>Our Little Universe ♡</h1>
+      <p>Every little moment with you is my favorite.</p>
+    </header>
+
+    <!-- MEMORY TREE -->
+    <section class="memory-section" aria-label="Our five memories">
+
+      <div class="memory-tree">
+
+        <!-- TREE LEAVES -->
+        <div class="leaf-cluster cluster-top"></div>
+        <div class="leaf-cluster cluster-left"></div>
+        <div class="leaf-cluster cluster-right"></div>
+        <div class="leaf-cluster cluster-center"></div>
+        <div class="leaf-cluster cluster-left-low"></div>
+        <div class="leaf-cluster cluster-right-low"></div>
+
+        <!-- TREE BRANCHES -->
+        <div class="tree-branch branch-left"></div>
+        <div class="tree-branch branch-right"></div>
+        <div class="tree-branch branch-left-low"></div>
+        <div class="tree-branch branch-right-low"></div>
+        <div class="tree-branch branch-upper"></div>
+
+        <!-- TREE TRUNK -->
+        <div class="tree-trunk">
+          <span class="trunk-heart">♥</span>
+        </div>
+
+        <!-- CLICKABLE PHOTO 1 -->
+        <button class="photo-frame frame-one memory-button"
+                type="button"
+                data-memory-title="Our First Memory ♡"
+                data-memory-message="This is one of my favorite memories with you. Every time I look at this picture, I remember how happy you make me. I wish I could go back to this moment and hold you a little longer. I love you, mahal ko.">
+
+          <span class="hanging-string"></span>
+          <img src="images/photo1.jpg" alt="Our first memory">
+        </button>
+
+        <!-- CLICKABLE PHOTO 2 -->
+        <button class="photo-frame frame-two memory-button"
+                type="button"
+                data-memory-title="A Moment With You ♡"
+                data-memory-message="Even the simplest moments become special when I spend them with you. I hope we get to make many more memories like this together. Every moment with you is worth keeping.">
+
+          <span class="hanging-string"></span>
+          <img src="images/photo2.jpg" alt="Our second memory">
+        </button>
+
+        <!-- CLICKABLE PHOTO 3 -->
+        <button class="photo-frame frame-three memory-button"
+                type="button"
+                data-memory-title="My Favorite Person ♡"
+                data-memory-message="You are still my favorite person, even on the days when distance keeps us apart. I would choose you in every lifetime. I miss you more than words can explain.">
+
+          <span class="hanging-string"></span>
+          <img src="images/photo3.jpg" alt="Our third memory">
+        </button>
+
+        <!-- CLICKABLE PHOTO 4 -->
+        <button class="photo-frame frame-four memory-button"
+                type="button"
+                data-memory-title="A Memory to Keep ♡"
+                data-memory-message="I want to keep collecting moments with you. More laughter, more pictures, more adventures, and more reasons to fall in love with you. Here's to all the memories we have yet to make.">
+
+          <span class="hanging-string"></span>
+          <img src="images/photo4.jpg" alt="Our fourth memory">
+        </button>
+
+        <!-- CLICKABLE PHOTO 5 -->
+        <button class="photo-frame frame-five memory-button"
+                type="button"
+                data-memory-title="My Little Universe ♡"
+                data-memory-message="Out of all the beautiful things in this world, you are still my favorite. Thank you for being part of my life and making it feel like home. I love you always, mahal ko.">
+
+          <span class="hanging-string"></span>
+          <img src="images/photo5.jpg" alt="Our fifth memory">
+        </button>
+
+      </div>
+
+      <p class="tree-caption">
+        Five memories, one beautiful story. ♡
+      </p>
+
+      <p class="photo-hint">
+        Tap each picture to open a special message ♡
+      </p>
+
+    </section>
+
+
+    <!-- LETTER AND POEM BUTTONS -->
+    <section class="options-container">
+
+      <button class="option-button" type="button"
+              data-modal="letterModal">
+        💌 Read My Letter
+      </button>
+
+      <button class="option-button" type="button"
+              data-modal="poemModal">
+        🌷 Read My Poem
+      </button>
+
+    </section>
+
+    <p class="dashboard-footer">
+      Distance means so little when someone means so much. ♡
+    </p>
+
+  </main>
+
+
+  <!-- LOVE LETTER -->
+  <div class="modal" id="letterModal" aria-hidden="true">
+    <div class="modal-content letter-content"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="letterTitle">
+
+      <button class="close" type="button"
+              aria-label="Close letter">&times;</button>
+
+      <div class="letter-decoration">♡</div>
+
+      <h2 id="letterTitle">My Dearest Love ♡</h2>
+
+      <p id="letterText" class="typing-letter">My love,
+
+hi babyy happy first monthsary mahal wah time flies so fast one month natang wa nag kita but still our love for each never changes and thank you for being the love of my life mahal ko.
+
+love I don't tell you this more often, but sometimes when I think of us it scares me how much I'd miss you, miss us if we choose to let go. It's overwhelming in the softest way.
+
+Maybe you didn't notice it baby but I love the way you roll your eyes when you are annoyed, the way you smile, that dimple of yours is so cute. The way you nag at me even though I'm older than you. That's why I want to piss you off in the sweetest way for me to enjoy your reaction wahh. It satisfies me if you get totally pissed off but I'll suyo you naman kaagad. I love you babyy.
+
+Baby I've been with you for almost six months and I loved being part of your routine. It's an honour to be loved by you mahal ko. I love being loved by you, and being with you for more years or a lifetime is a dream that I want to achieve. But for now let's focus on the present and value every time we have a chance.
+
+I know baby these coming days, weeks, and months will be more difficult and hard for us because of the distance and different timetables, but I know that our love will find us together and bind us together.
+
+Baby you always have me and I can be whatever you want me to be: your wife, your friend, your ate, your girlfriend, and even your baby ay HAHAHAH. But kidding aside, you can always rant and kwento your days to me baby. And if you feel any bad emotions just tell me so I can be with you and reassure you that you don't have to worry about something mahal kitaa sobra love.
+
+Sorry baby if I'm inconsiderate sometimes, if I think of my own wants and disregard your feelings. My bad if I always make you cry mahal ko. And baby, if you're tired of holding on and understanding me, and you suffer alone just for this relationship, tell me mahal ko. I'll never want you to carry everything alone.
+
+Again, happy birthday baby ay happy monthsary lovee. Our distance may separate us but our love is a bond that binds us close.
+
+iloveyouuu babyy
+
+Forever yours. ♡</p>
+
+      <p class="letter-signature">Forever yours. ♡</p>
+
+    </div>
+  </div>
+
+
+  <!-- POEM -->
+  <div class="modal" id="poemModal" aria-hidden="true">
+    <div class="modal-content poem-content"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="poemTitle">
+
+      <button class="close" type="button"
+              aria-label="Close poem">&times;</button>
+
+      <div class="letter-decoration">🌷</div>
+
+      <h2 id="poemTitle">Until We Meet ♡</h2>
+
+      <p class="poem-text">Time is passing like a fleeting breeze,
+Days keep going with no guarantees.
+Weeks go by, and the nights feel long,
+Yet our love keeps growing, steady and strong.
+
+Missing the warmth of each other's embrace,
+Wishing I could see your beautiful face.
+Longing to hold you close to me,
+And dreaming of the day we'll finally be.
+
+Counting the moments, watching time go by,
+Asking how long beneath the same sky.
+How many more days must I wait,
+Before I can call you mine and seal our fate?
+
+Until that day, I'll patiently stay,
+Loving you more with each passing day.
+No matter the distance, no matter how long,
+My heart will be yours, where it belongs.</p>
+
+    </div>
+  </div>
+
+
+  <!-- INDIVIDUAL PHOTO MEMORY POPUP -->
+  <div class="modal" id="memoryModal" aria-hidden="true">
+    <div class="modal-content memory-modal-content"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="memoryTitle">
+
+      <button class="close" type="button"
+              aria-label="Close memory">&times;</button>
+
+      <div class="memory-heart">♡</div>
+
+      <h2 id="memoryTitle">A Special Memory ♡</h2>
+
+      <p id="memoryMessage"></p>
+
+      <p class="memory-signature">
+        A little piece of our story. ♡
+      </p>
+
+    </div>
+  </div>
+
+
+  <!-- TWO-SONG MUSIC PLAYER -->
+  <audio id="backgroundMusic" preload="auto"></audio>
+
+  <button class="music-button" id="musicButton"
+          type="button" aria-label="Play background music">
+    ♫ Play Music
+  </button>
+
+</body>
+</html>
